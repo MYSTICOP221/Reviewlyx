@@ -1,0 +1,25 @@
+{
+  "name": "ai-pr-reviewer",
+  "version": "1.0.0",
+  "description": "GitHub App that reviews pull requests with Claude and posts inline comments",
+  "type": "module",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "node --env-file=.env --import tsx src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "@octokit/auth-app": "^7.1.0",
+    "@octokit/rest": "^21.0.0",
+    "@octokit/webhooks-methods": "^5.1.0",
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
