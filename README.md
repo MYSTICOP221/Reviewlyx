@@ -1,4 +1,4 @@
-# AI PR Reviewer
+# Reviewlyx
 
 A GitHub App that reviews every pull request with Claude. When a PR is opened or updated, it reads the diff, asks Claude for bugs and security issues, and posts inline comments on the exact lines.
 
